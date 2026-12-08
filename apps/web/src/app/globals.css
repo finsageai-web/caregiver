@@ -4,16 +4,42 @@
   --font-sans: var(--font-noto-sans), var(--font-noto-bengali), ui-sans-serif, system-ui, sans-serif;
   --color-brand-50: #effaf8;
   --color-brand-100: #d6f2ed;
+  --color-brand-200: #a9e0d6;
+  --color-brand-300: #74c7ba;
+  --color-brand-500: #1a8f82;
   --color-brand-600: #0f766e;
   --color-brand-700: #115e59;
-  --color-brand-900: #134e4a;
+  --color-brand-800: #0e4f4a;
+  --color-brand-900: #0b3f3b;
+  --color-brand-950: #062a27;
 }
 
 html {
   color-scheme: light;
+  scroll-padding-top: 5rem;
 }
 
 body {
   background: #fbfbf9;
   color: #1c1917;
+}
+
+/* Bangla script needs a little more line height to keep vowel signs clear. */
+:lang(bn) body {
+  line-height: 1.7;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-brand-500);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
 }
