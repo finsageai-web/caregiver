@@ -8,8 +8,8 @@ overseas jobs and local home-care work.
 | Path | What | Status |
 | --- | --- | --- |
 | `backend/` | Laravel 13 API (`/api/v1`) and Filament admin panel (`/admin`), PostgreSQL | Phase 1 in progress |
-| `apps/mobile/` | Flutter caregiver app (Android first) | Next |
-| `apps/web/` | Next.js public site, certificate check and employer portal | Next |
+| `apps/mobile/` | Flutter caregiver app (Android first) | Phase 1 in progress |
+| `apps/web/` | Next.js public site and certificate check; employer portal in phase 2 | Phase 1 in progress |
 | `docs/` | API notes and decisions | |
 
 One API serves every front end. The apps never talk to the database or outside services directly;
@@ -25,4 +25,5 @@ the API enforces roles and writes the audit log.
 
 ## Getting started
 
-See [backend/README.md](backend/README.md).
+See [backend/README.md](backend/README.md), [apps/web/README.md](apps/web/README.md) and
+[apps/mobile/README.md](apps/mobile/README.md).
