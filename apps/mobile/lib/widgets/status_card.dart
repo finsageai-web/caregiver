@@ -24,6 +24,11 @@ class StatusCard extends StatelessWidget {
     };
 
     return Card(
+      color: Color.alphaBlend(color.withValues(alpha: 0.06), Colors.white),
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(16),
+        side: BorderSide(color: color.withValues(alpha: 0.3)),
+      ),
       child: Padding(
         padding: const EdgeInsets.all(16),
         child: Column(
@@ -31,13 +36,17 @@ class StatusCard extends StatelessWidget {
           children: [
             Row(
               children: [
-                Icon(icon, color: color),
-                const SizedBox(width: 8),
+                Container(
+                  padding: const EdgeInsets.all(6),
+                  decoration: BoxDecoration(color: color.withValues(alpha: 0.12), shape: BoxShape.circle),
+                  child: Icon(icon, color: color, size: 20),
+                ),
+                const SizedBox(width: 10),
                 Text(l.status(profile.status), style: Theme.of(context).textTheme.titleMedium?.copyWith(color: color)),
               ],
             ),
             const SizedBox(height: 8),
-            Text(help),
+            Text(help, style: Theme.of(context).textTheme.bodyMedium?.copyWith(color: const Color(0xFF292524))),
             if (profile.status == 'draft' || profile.status == 'rejected') ...[
               const SizedBox(height: 12),
               LinearProgressIndicator(value: profile.completionPercent / 100),

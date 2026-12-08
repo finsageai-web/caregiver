@@ -399,4 +399,64 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get skillMedicationSupport => 'Medication support';
+
+  @override
+  String get welcomeTagline => 'Train in Bangla, get certified, and work in Bangladesh or abroad.';
+
+  @override
+  String get signInBenefitFree => 'Free registration and Foundation course';
+
+  @override
+  String get signInBenefitCertificate => 'A certificate employers can check online';
+
+  @override
+  String get signInBenefitJobs => 'Home-care jobs in Bangladesh and placements overseas';
+
+  @override
+  String get signInPrivacy => 'We use your number only to sign you in and to send you updates about your account.';
+
+  @override
+  String get journeyTitle => 'Your path';
+
+  @override
+  String get journeyRegister => 'Register';
+
+  @override
+  String get journeyVerify => 'Get verified';
+
+  @override
+  String get journeyTrain => 'Train';
+
+  @override
+  String get journeyCertify => 'Get certified';
+
+  @override
+  String get journeyWork => 'Find work';
+
+  @override
+  String journeyNext(String step) {
+    return 'Next step: $step';
+  }
+
+  @override
+  String get quickLinks => 'Quick links';
+
+  @override
+  String get quickDocuments => 'Upload documents';
+
+  @override
+  String get quickCourses => 'Find a course';
+
+  @override
+  String get quickCertificates => 'My certificates';
+
+  @override
+  String get safetyTitle => 'Stay safe';
+
+  @override
+  String get safetyBody =>
+      'CareGiver never asks for money for a job promise. Never pay anyone to get an overseas job, and never hand your passport to a stranger.';
+
+  @override
+  String get dashboardLead => 'Here is where you are on your caregiving path.';
 }

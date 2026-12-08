@@ -398,4 +398,64 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get skillMedicationSupport => 'ওষুধ খাওয়ানোয় সহায়তা';
+
+  @override
+  String get welcomeTagline => 'বাংলায় প্রশিক্ষণ নিন, সনদ অর্জন করুন, আর দেশে বা বিদেশে কাজ করুন।';
+
+  @override
+  String get signInBenefitFree => 'বিনামূল্যে নিবন্ধন ও ফাউন্ডেশন কোর্স';
+
+  @override
+  String get signInBenefitCertificate => 'নিয়োগকর্তারা অনলাইনে যাচাই করতে পারেন এমন সনদ';
+
+  @override
+  String get signInBenefitJobs => 'দেশে হোম কেয়ারের কাজ ও বিদেশে নিয়োগ';
+
+  @override
+  String get signInPrivacy => 'আপনার নম্বর শুধু সাইন ইন এবং আপনার অ্যাকাউন্টের খবর জানাতে ব্যবহার করা হয়।';
+
+  @override
+  String get journeyTitle => 'আপনার পথ';
+
+  @override
+  String get journeyRegister => 'নিবন্ধন';
+
+  @override
+  String get journeyVerify => 'যাচাই';
+
+  @override
+  String get journeyTrain => 'প্রশিক্ষণ';
+
+  @override
+  String get journeyCertify => 'সনদ';
+
+  @override
+  String get journeyWork => 'কাজ';
+
+  @override
+  String journeyNext(String step) {
+    return 'পরের ধাপ: $step';
+  }
+
+  @override
+  String get quickLinks => 'দ্রুত যান';
+
+  @override
+  String get quickDocuments => 'কাগজপত্র আপলোড';
+
+  @override
+  String get quickCourses => 'কোর্স খুঁজুন';
+
+  @override
+  String get quickCertificates => 'আমার সনদ';
+
+  @override
+  String get safetyTitle => 'নিরাপদ থাকুন';
+
+  @override
+  String get safetyBody =>
+      'CareGiver কখনো চাকরির প্রতিশ্রুতির জন্য টাকা চায় না। বিদেশে চাকরির জন্য কাউকে টাকা দেবেন না, আর অচেনা কারও হাতে পাসপোর্ট দেবেন না।';
+
+  @override
+  String get dashboardLead => 'কেয়ারগিভার হওয়ার পথে আপনি এখন কোথায় আছেন, দেখুন।';
 }
