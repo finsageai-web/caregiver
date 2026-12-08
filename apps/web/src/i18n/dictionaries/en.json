@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "title": "CareGiver: trained caregivers from Bangladesh",
+    "description": "Register, train and get certified as a caregiver, then work in Bangladesh or overseas."
+  },
+  "nav": {
+    "home": "Home",
+    "courses": "Courses",
+    "verify": "Check a certificate",
+    "language": "বাংলা"
+  },
+  "home": {
+    "eyebrow": "For caregivers in Bangladesh",
+    "title": "Train as a caregiver and work at home or abroad",
+    "lead": "Sign up with your phone number, get verified, finish free and paid courses in Bangla, and earn a certificate that employers can check.",
+    "ctaApp": "Get the app",
+    "ctaCourses": "See the courses",
+    "appSoon": "The Android app is coming soon.",
+    "stepsTitle": "How it works",
+    "steps": [
+      { "title": "Sign up", "body": "Use your mobile number. We send you a code by SMS." },
+      { "title": "Get verified", "body": "Upload your NID and a selfie. Our team checks them within 3 working days." },
+      { "title": "Train", "body": "Watch lessons in Bangla, pass the quizzes and the practical exam." },
+      { "title": "Work", "body": "Take local home-care jobs or apply for overseas placements." }
+    ],
+    "employersTitle": "For employers",
+    "employersBody": "Care homes, hospitals and agencies abroad can hire verified, certified caregivers. Every certificate can be checked online.",
+    "employersCta": "Check a certificate"
+  },
+  "courses": {
+    "title": "Courses",
+    "lead": "Every course is taught in Bangla and English. Pass all lessons and tests to receive a certificate.",
+    "free": "Free",
+    "hours": "{n} hours",
+    "practical": "Includes a practical exam",
+    "validity": "Certificate valid for {n} months",
+    "empty": "No courses are open yet. Please check back soon.",
+    "error": "Courses could not be loaded right now. Please try again later.",
+    "loading": "Loading courses…",
+    "levels": {
+      "foundation": "Foundation",
+      "specialised": "Specialised",
+      "overseas_ready": "Overseas ready"
+    },
+    "modules": "What you will learn",
+    "assessments": "Tests",
+    "passMark": "Pass mark {n}%",
+    "questions": "{n} questions",
+    "batches": "Upcoming practical classes",
+    "seatsLeft": "{n} seats left",
+    "noBatches": "No practical classes are scheduled yet.",
+    "enrollInApp": "Enrol in the CareGiver app.",
+    "back": "All courses",
+    "lessonTypes": { "video": "Video", "pdf": "PDF", "text": "Reading" },
+    "minutes": "{n} min"
+  },
+  "verify": {
+    "title": "Check a certificate",
+    "lead": "Enter the code printed on the certificate, for example CG-7KQ2-M8XP.",
+    "label": "Certificate code",
+    "submit": "Check",
+    "invalidFormat": "Codes look like CG-XXXX-XXXX.",
+    "notFound": "No certificate has this code. Check the code and try again.",
+    "error": "The check could not be completed right now. Please try again later.",
+    "loading": "Checking…",
+    "holder": "Holder",
+    "course": "Course",
+    "level": "Level",
+    "issued": "Issued",
+    "expires": "Valid until",
+    "never": "Does not expire",
+    "status": {
+      "valid": "Valid",
+      "expired": "Expired",
+      "revoked": "Revoked"
+    },
+    "another": "Check another code"
+  },
+  "footer": {
+    "rights": "CareGiver",
+    "tagline": "Trained, verified caregivers from Bangladesh."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "back": "Go to the home page"
+  }
+}

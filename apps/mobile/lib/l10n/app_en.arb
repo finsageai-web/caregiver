@@ -1,0 +1,234 @@
+{
+  "@@locale": "en",
+  "appTitle": "CareGiver",
+  "signInTitle": "Sign in with your phone",
+  "signInLead": "We will send a 6-digit code by SMS.",
+  "phoneLabel": "Mobile number",
+  "phoneInvalid": "Enter a valid Bangladeshi mobile number, for example 01712345678.",
+  "sendCode": "Send code",
+  "otpTitle": "Enter the code",
+  "otpLead": "We sent a code to {phone}.",
+  "@otpLead": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "otpLabel": "6-digit code",
+  "verify": "Continue",
+  "resendCode": "Send a new code",
+  "networkError": "Could not reach the server. Check your internet and try again.",
+  "retry": "Try again",
+  "tabHome": "Home",
+  "tabTraining": "Training",
+  "tabProfile": "Profile",
+  "tabCertificates": "Certificates",
+  "language": "Language",
+  "signOut": "Sign out",
+  "greeting": "Welcome",
+  "profileProgress": "Profile {percent}% complete",
+  "@profileProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "statusDraft": "Not submitted",
+  "statusPendingReview": "Under review",
+  "statusVerified": "Verified",
+  "statusRejected": "Needs changes",
+  "statusSuspended": "Suspended",
+  "statusDraftHelp": "Complete your profile and upload your documents, then send it for review.",
+  "statusPendingHelp": "Our team is checking your documents. This takes up to 3 working days.",
+  "statusVerifiedHelp": "You are verified. Clients and employers can now see your profile.",
+  "statusRejectedHelp": "Please fix this and send your profile again: {reason}",
+  "@statusRejectedHelp": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "statusSuspendedHelp": "Your account is paused. Please contact support.",
+  "continueTraining": "Continue training",
+  "noTrainingYet": "You have not started a course yet.",
+  "browseCourses": "Browse courses",
+  "editProfile": "Edit details",
+  "documents": "Documents",
+  "skills": "Skills",
+  "submitForReview": "Send for review",
+  "submitted": "Sent for review.",
+  "missingFields": "Still needed: {items}",
+  "@missingFields": {
+    "placeholders": {
+      "items": {
+        "type": "String"
+      }
+    }
+  },
+  "nameEn": "Full name as on passport (English)",
+  "nameBn": "Name in Bangla",
+  "gender": "Gender",
+  "genderFemale": "Female",
+  "genderMale": "Male",
+  "genderOther": "Other",
+  "dateOfBirth": "Date of birth",
+  "nid": "NID number",
+  "district": "District",
+  "yearsExperience": "Years of care experience",
+  "availableLocal": "I want local home-care jobs",
+  "availableOverseas": "I want to work overseas",
+  "save": "Save",
+  "saved": "Saved.",
+  "required": "Required",
+  "requiredDoc": "Required",
+  "upload": "Upload",
+  "takePhoto": "Take a photo",
+  "chooseFromGallery": "Choose from gallery",
+  "docPending": "Waiting for review",
+  "docApproved": "Approved",
+  "docRejected": "Rejected: {reason}",
+  "@docRejected": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "notUploaded": "Not uploaded",
+  "expiryDate": "Expiry date",
+  "delete": "Delete",
+  "uploaded": "Uploaded.",
+  "courses": "Courses",
+  "myCourses": "My courses",
+  "free": "Free",
+  "hours": "{n} hours",
+  "@hours": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "practicalExam": "Practical exam",
+  "levelFoundation": "Foundation",
+  "levelSpecialised": "Specialised",
+  "levelOverseasReady": "Overseas ready",
+  "enroll": "Enrol",
+  "enrolled": "Enrolled",
+  "pendingPayment": "Waiting for payment. Pay the fee at the training centre; online payment is coming soon.",
+  "progress": "{percent}% done",
+  "@progress": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "lessons": "Lessons",
+  "tests": "Tests",
+  "markDone": "Mark as done",
+  "done": "Done",
+  "openLink": "Open the video or PDF",
+  "linkCopied": "Link copied. Paste it in your browser.",
+  "startQuiz": "Start test",
+  "passMark": "Pass mark {n}%",
+  "@passMark": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "passed": "Passed",
+  "lastScore": "Last score {n}%",
+  "@lastScore": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "practicalHelp": "Book your practical exam at a training centre. The trainer will enter your result.",
+  "questionOf": "Question {current} of {total}",
+  "@questionOf": {
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "next": "Next",
+  "back": "Back",
+  "submit": "Submit",
+  "quizPassed": "You passed with {score}%.",
+  "@quizPassed": {
+    "placeholders": {
+      "score": {
+        "type": "String"
+      }
+    }
+  },
+  "quizFailed": "You scored {score}%. You need {passMark}% to pass.",
+  "@quizFailed": {
+    "placeholders": {
+      "score": {
+        "type": "String"
+      },
+      "passMark": {
+        "type": "String"
+      }
+    }
+  },
+  "certificateEarned": "Certificate earned: {code}",
+  "@certificateEarned": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "noCertificates": "Finish a course to earn your first certificate.",
+  "certificateCode": "Code {code}",
+  "@certificateCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "validUntil": "Valid until {date}",
+  "@validUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "certValid": "Valid",
+  "certExpired": "Expired",
+  "certRevoked": "Revoked",
+  "shareCode": "Copy check link",
+  "copied": "Copied.",
+  "fieldFullNameEn": "name",
+  "fieldGender": "gender",
+  "fieldDateOfBirth": "date of birth",
+  "fieldDistrict": "district",
+  "fieldNid": "NID number",
+  "skillElderlyCare": "Elderly care",
+  "skillDementiaCare": "Dementia care",
+  "skillPatientCare": "Patient care",
+  "skillPostSurgeryCare": "Post-surgery care",
+  "skillDisabilityCare": "Disability care",
+  "skillChildCare": "Child care",
+  "skillFirstAid": "First aid",
+  "skillCooking": "Cooking",
+  "skillHousekeeping": "Housekeeping",
+  "skillMobilitySupport": "Mobility support",
+  "skillMedicationSupport": "Medication support"
+}
