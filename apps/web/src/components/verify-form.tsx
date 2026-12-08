@@ -31,10 +31,10 @@ export function VerifyForm({
         router.push(`/${lang}/verify/${value}`);
       }}
     >
-      <label htmlFor="code" className="text-sm font-medium">
+      <label htmlFor="code" className="font-medium">
         {labels.label}
       </label>
-      <div className="flex gap-2">
+      <div className="flex flex-col gap-3 sm:flex-row">
         <input
           id="code"
           name="code"
@@ -45,14 +45,14 @@ export function VerifyForm({
           spellCheck={false}
           aria-invalid={error ? true : undefined}
           aria-describedby={error ? "code-error" : undefined}
-          className="w-full rounded-lg border border-stone-300 bg-white px-3 py-2.5 font-mono uppercase tracking-wider outline-none focus:border-brand-600 focus:ring-2 focus:ring-brand-100"
+          className="min-h-12 w-full rounded-xl border border-stone-300 bg-white px-4 font-mono text-lg uppercase tracking-wider outline-none placeholder:text-stone-500 focus:border-brand-600 focus:ring-4 focus:ring-brand-100"
         />
-        <button type="submit" className="shrink-0 rounded-lg bg-brand-600 px-5 py-2.5 text-sm font-medium text-white hover:bg-brand-700">
+        <button type="submit" className="min-h-12 shrink-0 rounded-xl bg-brand-700 px-6 font-semibold text-white hover:bg-brand-800">
           {labels.submit}
         </button>
       </div>
       {error && (
-        <p id="code-error" className="text-sm text-red-700">
+        <p id="code-error" role="alert" className="text-red-700">
           {error}
         </p>
       )}

@@ -23,6 +23,15 @@ describe("dictionaries", () => {
 
   it("have the same keys in Bangla and English", () => {
     expect(keys(bn).sort()).toEqual(keys(en).sort());
-    expect(bn.home.steps).toHaveLength(en.home.steps.length);
+  });
+
+  it("have lists of the same length in both languages", () => {
+    const shape = (o: unknown): unknown =>
+      Array.isArray(o)
+        ? o.map(shape)
+        : o && typeof o === "object"
+          ? Object.fromEntries(Object.entries(o).map(([k, v]) => [k, shape(v)]))
+          : typeof o;
+    expect(shape(bn)).toEqual(shape(en));
   });
 });

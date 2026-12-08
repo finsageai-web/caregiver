@@ -230,5 +230,31 @@
   "skillCooking": "Cooking",
   "skillHousekeeping": "Housekeeping",
   "skillMobilitySupport": "Mobility support",
-  "skillMedicationSupport": "Medication support"
+  "skillMedicationSupport": "Medication support",
+  "welcomeTagline": "Train in Bangla, get certified, and work in Bangladesh or abroad.",
+  "signInBenefitFree": "Free registration and Foundation course",
+  "signInBenefitCertificate": "A certificate employers can check online",
+  "signInBenefitJobs": "Home-care jobs in Bangladesh and placements overseas",
+  "signInPrivacy": "We use your number only to sign you in and to send you updates about your account.",
+  "journeyTitle": "Your path",
+  "journeyRegister": "Register",
+  "journeyVerify": "Get verified",
+  "journeyTrain": "Train",
+  "journeyCertify": "Get certified",
+  "journeyWork": "Find work",
+  "journeyNext": "Next step: {step}",
+  "@journeyNext": {
+    "placeholders": {
+      "step": {
+        "type": "String"
+      }
+    }
+  },
+  "quickLinks": "Quick links",
+  "quickDocuments": "Upload documents",
+  "quickCourses": "Find a course",
+  "quickCertificates": "My certificates",
+  "safetyTitle": "Stay safe",
+  "safetyBody": "CareGiver never asks for money for a job promise. Never pay anyone to get an overseas job, and never hand your passport to a stranger.",
+  "dashboardLead": "Here is where you are on your caregiving path."
 }

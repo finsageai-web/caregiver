@@ -1,35 +1,678 @@
 {
   "meta": {
-    "title": "CareGiver: trained caregivers from Bangladesh",
-    "description": "Register, train and get certified as a caregiver, then work in Bangladesh or overseas."
+    "title": "CareGiver: trained, verified caregivers from Bangladesh",
+    "description": "CareGiver trains and certifies caregivers in Bangladesh and connects them with care employers overseas, especially in Japan, and with families who need home care."
   },
   "nav": {
     "home": "Home",
-    "courses": "Courses",
+    "main": "Main",
+    "skip": "Skip to content",
+    "menu": "Open menu",
+    "close": "Close menu",
+    "caregivers": "For caregivers",
+    "employers": "Overseas employers",
+    "homeCare": "Home care",
+    "courses": "Training",
     "verify": "Check a certificate",
+    "about": "About",
+    "contact": "Contact us",
     "language": "বাংলা"
   },
+  "common": {
+    "learnMore": "Learn more",
+    "appSoon": "The Android app is in testing and will be on Google Play soon.",
+    "getApp": "Get the Android app",
+    "seeCourses": "Browse training",
+    "talkToUs": "Talk to our team",
+    "faqTitle": "Common questions",
+    "sample": "Sample"
+  },
   "home": {
-    "eyebrow": "For caregivers in Bangladesh",
-    "title": "Train as a caregiver and work at home or abroad",
-    "lead": "Sign up with your phone number, get verified, finish free and paid courses in Bangla, and earn a certificate that employers can check.",
-    "ctaApp": "Get the app",
-    "ctaCourses": "See the courses",
-    "appSoon": "The Android app is coming soon.",
-    "stepsTitle": "How it works",
-    "steps": [
-      { "title": "Sign up", "body": "Use your mobile number. We send you a code by SMS." },
-      { "title": "Get verified", "body": "Upload your NID and a selfie. Our team checks them within 3 working days." },
-      { "title": "Train", "body": "Watch lessons in Bangla, pass the quizzes and the practical exam." },
-      { "title": "Work", "body": "Take local home-care jobs or apply for overseas placements." }
+    "eyebrow": "Caregivers from Bangladesh, trained for the world",
+    "title": "Skilled, caring hands. Verified before they reach you.",
+    "lead": "CareGiver trains Bangladeshi caregivers in Bangla, checks every identity and certificate, and connects them with care homes and hospitals overseas and with families at home.",
+    "primary": "Start as a caregiver",
+    "secondary": "Hire caregivers",
+    "card": {
+      "label": "Caregiver profile",
+      "name": "Caregiver name",
+      "role": "Elderly care · Japanese N4 in progress",
+      "checks": [
+        "NID and selfie verified",
+        "Foundation certificate passed",
+        "Practical exam passed",
+        "Police clearance on file"
+      ],
+      "code": "Certificate code",
+      "status": "Valid"
+    },
+    "trust": [
+      {
+        "title": "Identity checked",
+        "body": "NID, selfie and documents reviewed by our verification team."
+      },
+      {
+        "title": "Skills tested",
+        "body": "Online lessons, quizzes and an in-person practical exam."
+      },
+      {
+        "title": "Certificates anyone can check",
+        "body": "Every certificate carries a code and QR you can verify online."
+      },
+      {
+        "title": "Fair recruitment",
+        "body": "Clear fees, written contracts and support after arrival."
+      }
     ],
-    "employersTitle": "For employers",
-    "employersBody": "Care homes, hospitals and agencies abroad can hire verified, certified caregivers. Every certificate can be checked online.",
-    "employersCta": "Check a certificate"
+    "audiences": {
+      "eyebrow": "Who we serve",
+      "title": "One platform, three ways to work with us",
+      "items": [
+        {
+          "title": "Caregivers",
+          "body": "Register free with your phone number, train in Bangla, earn a certificate and apply for jobs in Bangladesh or abroad.",
+          "cta": "How it works for caregivers"
+        },
+        {
+          "title": "Overseas employers",
+          "body": "Care homes, hospitals and licensed agencies abroad can hire trained caregivers whose identity, skills and paperwork we track from offer to arrival.",
+          "cta": "Hiring from Bangladesh"
+        },
+        {
+          "title": "Families in Bangladesh",
+          "body": "Book a verified, certified caregiver for an elderly parent, a patient at home or recovery after surgery.",
+          "cta": "Home care in Bangladesh"
+        }
+      ]
+    },
+    "journey": {
+      "eyebrow": "From sign-up to first job",
+      "title": "A clear path, one step at a time",
+      "steps": [
+        {
+          "title": "Sign up",
+          "body": "Register with your mobile number. We send a one-time code by SMS."
+        },
+        {
+          "title": "Get verified",
+          "body": "Upload your NID and a selfie. Our team reviews them, usually within 3 working days."
+        },
+        {
+          "title": "Train and certify",
+          "body": "Study in Bangla on your phone, pass the quizzes and the practical exam, and receive your certificate."
+        },
+        {
+          "title": "Work at home or abroad",
+          "body": "Take home-care jobs in Bangladesh, or apply for overseas placements that match your training."
+        }
+      ]
+    },
+    "destinations": {
+      "eyebrow": "Where caregivers go",
+      "title": "Overseas placements, matched to each country's rules",
+      "lead": "Every country has its own visa, language and test requirements. We train for them and track each one for every hire.",
+      "items": [
+        {
+          "name": "Japan",
+          "status": "Main focus",
+          "body": "Specified Skilled Worker (Nursing Care) visa. Needs the care skills test and Japanese language tests."
+        },
+        {
+          "name": "Gulf countries",
+          "status": "By demand",
+          "body": "Household and facility caregiver roles, with the medical and attestation steps each country requires."
+        },
+        {
+          "name": "Italy and Europe",
+          "status": "By demand",
+          "body": "Domestic and elderly care routes where Bangladesh is an eligible country in that year's quota."
+        },
+        {
+          "name": "United Kingdom",
+          "status": "Not open",
+          "body": "The UK closed overseas recruitment of care workers in July 2025. We do not offer UK care jobs."
+        }
+      ],
+      "cta": "See what employers need"
+    },
+    "training": {
+      "eyebrow": "Training",
+      "title": "Three levels of training, built for real care work",
+      "items": [
+        {
+          "title": "Foundation",
+          "body": "Hygiene, safety, first aid, patient dignity and communication. Needed for any home-care job."
+        },
+        {
+          "title": "Specialised",
+          "body": "Elderly and dementia care, post-surgery recovery, disability and child care, with a practical exam."
+        },
+        {
+          "title": "Overseas ready",
+          "body": "Country care standards, workplace culture and language preparation: Japanese, English or Arabic."
+        }
+      ]
+    },
+    "verify": {
+      "title": "Checking a caregiver's certificate?",
+      "body": "Enter the code printed on the certificate or scan its QR code. You will see whether it is valid, expired or revoked.",
+      "cta": "Check a certificate"
+    },
+    "faq": [
+      {
+        "q": "Does it cost anything to register?",
+        "a": "No. Registering, verification and the Foundation course are free. Some specialised and overseas courses have a fee, which is shown before you enrol."
+      },
+      {
+        "q": "Do I need experience to start?",
+        "a": "No. Many caregivers start with care for a family member. The Foundation course teaches the basics, and the practical exam checks that you can do them safely."
+      },
+      {
+        "q": "Which countries can I work in?",
+        "a": "Japan is our main destination. We also place caregivers in other countries when employers there have open demand and the route is legal for Bangladeshi workers."
+      },
+      {
+        "q": "How do employers know a certificate is real?",
+        "a": "Every certificate has a unique code and QR code. Anyone can check it on this website and see whether it is valid."
+      }
+    ],
+    "final": {
+      "title": "Ready to start your caregiving career?",
+      "body": "Join free with your mobile number. Training is in Bangla, at your own pace, on your phone."
+    }
+  },
+  "caregivers": {
+    "metaTitle": "For caregivers",
+    "metaDescription": "Register free, get verified, train in Bangla and earn a certificate. Then take home-care jobs in Bangladesh or apply for overseas caregiver jobs.",
+    "eyebrow": "For caregivers",
+    "title": "Build a respected career in care, at home or abroad",
+    "lead": "Train in Bangla on your phone, earn a certificate employers can check, and get support at every step, from your first lesson to your first day at work overseas.",
+    "why": {
+      "title": "Why train with CareGiver",
+      "items": [
+        {
+          "title": "Learn in Bangla",
+          "body": "Short video lessons and readings in Bangla and English, made for low-cost phones and slow connections."
+        },
+        {
+          "title": "A certificate that is trusted",
+          "body": "Employers can check your certificate online with its code or QR, so your skills speak for you."
+        },
+        {
+          "title": "Jobs in Bangladesh and overseas",
+          "body": "Earn from home-care jobs while you prepare for an overseas placement."
+        },
+        {
+          "title": "Help with paperwork",
+          "body": "We guide you through medical tests, police clearance, visa, BMET clearance and pre-departure training."
+        }
+      ]
+    },
+    "steps": {
+      "title": "How to get started",
+      "items": [
+        {
+          "title": "Register with your mobile number",
+          "body": "Download the app and enter your number. We send a 6-digit code by SMS."
+        },
+        {
+          "title": "Complete your profile",
+          "body": "Add your name, date of birth, district, languages and any care experience."
+        },
+        {
+          "title": "Upload your documents",
+          "body": "Your NID (front and back) and a clear selfie. For overseas jobs, also your passport."
+        },
+        {
+          "title": "Get verified",
+          "body": "Our verification team checks your documents, usually within 3 working days. If something is unclear, we tell you what to fix."
+        },
+        {
+          "title": "Train and pass your exams",
+          "body": "Finish the lessons, pass each quiz (70% pass mark) and book your practical exam at a training centre."
+        },
+        {
+          "title": "Receive your certificate and apply",
+          "body": "Your certificate appears in the app with a QR code. Apply for home-care jobs or overseas placements."
+        }
+      ]
+    },
+    "documents": {
+      "title": "Documents you will need",
+      "lead": "Start with your NID and a selfie. The rest are only needed later, before your first job or overseas offer.",
+      "now": "To register",
+      "nowItems": [
+        "National ID card (NID), front and back",
+        "A clear selfie",
+        "Education certificates, if you have them",
+        "Any previous care training certificates"
+      ],
+      "later": "Before an overseas job",
+      "laterItems": [
+        "Machine-readable passport, valid for the whole contract",
+        "Police clearance certificate",
+        "Medical fitness report from an approved centre",
+        "Language test results, for example JFT-Basic or JLPT N4 for Japan"
+      ]
+    },
+    "overseas": {
+      "title": "Your journey to an overseas job",
+      "lead": "Working abroad legally takes several steps. We track each one in the app so you always know what comes next.",
+      "items": [
+        {
+          "title": "Overseas-ready training and tests",
+          "body": "Finish the course for your destination and pass the tests it requires. For Japan: the Nursing Care Skills test, a Japanese test (JFT-Basic or JLPT N4) and the Nursing Care Japanese test."
+        },
+        {
+          "title": "Matching and interview",
+          "body": "Employers see your verified profile only after you agree. Interviews are by video, and the time is shown in Bangladesh time."
+        },
+        {
+          "title": "Offer and contract",
+          "body": "You receive the offer and contract in a language you understand. Read it fully before you accept."
+        },
+        {
+          "title": "Medical, police clearance and visa",
+          "body": "We give you a checklist with due dates. The employer applies for what their country needs, such as Japan's Certificate of Eligibility."
+        },
+        {
+          "title": "BMET registration and clearance",
+          "body": "Register with BMET, give your fingerprints at the district office, attend the 3-day pre-departure orientation and receive your emigration clearance card."
+        },
+        {
+          "title": "Departure and support after arrival",
+          "body": "We share flight and arrival details, and check in with you after arrival. You can report a problem to our team from abroad."
+        }
+      ]
+    },
+    "fees": {
+      "title": "Fees, stated plainly",
+      "body": "Registration and the Foundation course are free. Paid courses show their fee before you enrol. For overseas jobs, you pay only for your training and government charges; the recruitment fee is paid by the employer. BMET emigration clearance has been free of charge since December 2024."
+    },
+    "warning": {
+      "title": "Protect yourself from fraud",
+      "body": "Never pay anyone for a promise of a job abroad. Never hand over your passport to an unknown person. CareGiver staff will never ask for money by phone or to a personal bKash or Nagad number."
+    },
+    "faq": [
+      {
+        "q": "Can men and women both register?",
+        "a": "Yes. Some countries and roles have their own age or gender rules. We show you the rules for each job before you apply."
+      },
+      {
+        "q": "I don't have a passport yet. Can I still start?",
+        "a": "Yes. Register, train and work locally first. You only need a passport when you apply for an overseas job."
+      },
+      {
+        "q": "What if my verification is rejected?",
+        "a": "We tell you the reason, such as a blurry photo, and you can fix it and send it again."
+      },
+      {
+        "q": "How long does it take to go to Japan?",
+        "a": "It depends mostly on how quickly you pass the Japanese language tests, which takes most learners several months of regular study. We show your progress in the app."
+      },
+      {
+        "q": "Will my documents be shared?",
+        "a": "Only with our verification team, and with an employer you have agreed to apply to. Your NID and passport are stored securely."
+      }
+    ],
+    "final": {
+      "title": "Your first step takes two minutes",
+      "body": "Register with your mobile number and start the free Foundation course today."
+    }
+  },
+  "employers": {
+    "metaTitle": "Hire caregivers from Bangladesh",
+    "metaDescription": "Hire trained, verified Bangladeshi caregivers for care homes, hospitals and home care abroad. Japan SSW Nursing Care, the Gulf and Europe. Every hire tracked from demand to arrival.",
+    "eyebrow": "For overseas employers",
+    "title": "Hire trained, verified caregivers from Bangladesh",
+    "lead": "Tell us how many caregivers you need. We shortlist candidates who are trained for your country, verified and ready for interview, and track every hire through visa, clearance and arrival.",
+    "primary": "Send us your demand",
+    "secondary": "Check a certificate",
+    "why": {
+      "title": "What you can count on",
+      "items": [
+        {
+          "title": "Verified identity",
+          "body": "NID-based identity checks, with names and dates of birth matched across NID, passport and visa."
+        },
+        {
+          "title": "Trained for your country",
+          "body": "Care skills plus the standards, culture and language your workplace needs."
+        },
+        {
+          "title": "Certificates you can check",
+          "body": "Every platform certificate has a unique code and QR you can verify online at any time."
+        },
+        {
+          "title": "Every hire tracked",
+          "body": "One record per hire, from offer to paperwork, departure and post-arrival check-ins."
+        },
+        {
+          "title": "Fair, legal recruitment",
+          "body": "Placements go through a BMET-licensed recruiting agency, with written contracts and no hidden worker fees."
+        },
+        {
+          "title": "Support after arrival",
+          "body": "We stay in touch with each caregiver after arrival, so small issues are solved before they grow."
+        }
+      ]
+    },
+    "process": {
+      "title": "How hiring works",
+      "lead": "Seven stages, one shared status for you, the caregiver and our team.",
+      "items": [
+        {
+          "title": "Demand",
+          "body": "You share the country, role, number of caregivers, salary, contract length and language level. We agree the recruitment fee with you."
+        },
+        {
+          "title": "Matching",
+          "body": "We shortlist caregivers who hold the right certificate, a valid passport and the required language score."
+        },
+        {
+          "title": "Interview",
+          "body": "You interview candidates by video. We handle scheduling across time zones."
+        },
+        {
+          "title": "Offer",
+          "body": "You send an offer; the caregiver accepts in the app and the signed contract is kept on the hire record."
+        },
+        {
+          "title": "Paperwork",
+          "body": "Medical test, police clearance, visa, demand letter attestation, BMET clearance and pre-departure orientation, each with an owner and due date."
+        },
+        {
+          "title": "Departure",
+          "body": "Flight details and arrival contact are shared, and you confirm when the caregiver has arrived."
+        },
+        {
+          "title": "After arrival",
+          "body": "Check-ins at 1, 3 and 6 months, and a channel for the caregiver to raise concerns."
+        }
+      ]
+    },
+    "countries": {
+      "title": "Country requirements",
+      "lead": "Requirements change. We confirm the current rules for every demand before recruiting.",
+      "items": [
+        {
+          "name": "Japan",
+          "status": "Main focus",
+          "points": [
+            "Specified Skilled Worker (i), Nursing Care",
+            "Nursing Care Skills Evaluation Test",
+            "JFT-Basic or JLPT N4, plus the Nursing Care Japanese Language Test",
+            "Employer obtains the Certificate of Eligibility"
+          ]
+        },
+        {
+          "name": "Saudi Arabia and the Gulf",
+          "status": "By demand",
+          "points": [
+            "Household caregivers usually hired as domestic workers (Musaned in Saudi Arabia)",
+            "Medical test at an approved centre",
+            "Demand letter attested by the Bangladesh mission",
+            "Extra rules apply to female workers"
+          ]
+        },
+        {
+          "name": "Italy",
+          "status": "By demand",
+          "points": [
+            "Domestic and family care quota under the Decreto Flussi",
+            "Separate entries for carers of elderly or disabled people",
+            "Employer obtains the nulla osta work authorisation"
+          ]
+        },
+        {
+          "name": "United Kingdom",
+          "status": "Not open",
+          "points": [
+            "Overseas recruitment of care workers closed on 22 July 2025",
+            "We do not recruit for UK care roles"
+          ]
+        }
+      ]
+    },
+    "need": {
+      "title": "What we need from you",
+      "items": [
+        "Company registration or trade licence",
+        "Licence to employ foreign workers, where your country requires one",
+        "A demand letter with role, salary, hours, accommodation and contract length",
+        "A named contact person for interviews and arrival"
+      ]
+    },
+    "licence": {
+      "title": "Licensed recruitment",
+      "body": "Every overseas placement is processed through a recruiting agency licensed by the Bureau of Manpower, Employment and Training (BMET), Bangladesh.",
+      "number": "Licence number:",
+      "pending": "Our recruiting licence details will be published here before placements open."
+    },
+    "faq": [
+      {
+        "q": "How long does a placement take?",
+        "a": "It depends on the destination. Once a candidate has the required tests, visa and clearance steps usually take a few months. We give you a timeline with each shortlist."
+      },
+      {
+        "q": "Can we see candidates before agreeing a fee?",
+        "a": "You can see anonymised summaries of available candidates. Full profiles are shared once your company is approved and the caregiver agrees."
+      },
+      {
+        "q": "Who pays the recruitment fee?",
+        "a": "The employer. Caregivers pay only for their own training and government charges, in line with ethical recruitment standards."
+      },
+      {
+        "q": "Can you train candidates for our specific needs?",
+        "a": "Yes. Employers can sponsor training for a demand, for example extra Japanese language hours or dementia care."
+      }
+    ],
+    "final": {
+      "title": "Tell us about your hiring needs",
+      "body": "Share your country, role and the number of caregivers you need. Our team will reply within 2 working days."
+    }
+  },
+  "homeCare": {
+    "metaTitle": "Home care in Bangladesh",
+    "metaDescription": "Book a verified, certified caregiver for elderly care, patient care, post-surgery recovery or child care at home in Bangladesh, by the shift, day or month.",
+    "eyebrow": "Home care in Bangladesh",
+    "title": "Trusted care for your family, at home",
+    "lead": "Book a verified caregiver who has passed our training and practical exam, for a few hours, a full day or a live-in month.",
+    "status": "Home-care booking opens soon. Contact us to be told when it opens in your area.",
+    "types": {
+      "title": "Care we provide",
+      "items": [
+        {
+          "title": "Elderly care",
+          "body": "Daily help, mobility, medicine reminders, company and dementia-aware care."
+        },
+        {
+          "title": "Patient care",
+          "body": "Support for people with long-term illness: hygiene, feeding, positioning and monitoring."
+        },
+        {
+          "title": "Post-surgery recovery",
+          "body": "Help in the first weeks home from hospital, following the doctor's instructions."
+        },
+        {
+          "title": "Disability support",
+          "body": "Patient, respectful help with daily living and getting around."
+        },
+        {
+          "title": "Child care",
+          "body": "Care for young children, including children with special needs."
+        },
+        {
+          "title": "Live-in care",
+          "body": "A caregiver who stays in your home for round-the-clock support, booked by the month."
+        }
+      ]
+    },
+    "booking": {
+      "title": "Ways to book",
+      "items": [
+        {
+          "title": "Shift",
+          "body": "From 4 hours, for appointments, respite or evenings."
+        },
+        {
+          "title": "Day package",
+          "body": "8 or 12 hours of care, day or night."
+        },
+        {
+          "title": "Live-in month",
+          "body": "Continuous care at home, booked monthly."
+        }
+      ]
+    },
+    "steps": {
+      "title": "How booking will work",
+      "items": [
+        {
+          "title": "Tell us what you need",
+          "body": "Choose the type of care, the date, the hours and your address."
+        },
+        {
+          "title": "Choose a caregiver",
+          "body": "See verified caregivers near you, with their certificates and reviews, and the full price before you pay."
+        },
+        {
+          "title": "Pay securely",
+          "body": "Pay by bKash, Nagad or card. We hold the payment until the job is done."
+        },
+        {
+          "title": "Care begins",
+          "body": "The caregiver checks in at your address and checks out at the end. You confirm, and then they are paid."
+        }
+      ]
+    },
+    "safety": {
+      "title": "Safety comes first",
+      "items": [
+        "Only verified caregivers with a valid certificate can be booked",
+        "Check-in and check-out at your address",
+        "An emergency button during every job that alerts our support team",
+        "Reviews only after a completed job",
+        "Payment held until you confirm the job was done"
+      ]
+    },
+    "faq": [
+      {
+        "q": "Can I choose a female caregiver?",
+        "a": "Yes. You can filter by gender and by language."
+      },
+      {
+        "q": "Are caregivers nurses?",
+        "a": "No. Caregivers provide personal care and support. They follow the instructions of your doctor or nurse but do not replace medical treatment."
+      },
+      {
+        "q": "What if I need to cancel?",
+        "a": "Cancellation is free until 12 hours before the start. Details will be shown before you book."
+      }
+    ],
+    "final": {
+      "title": "Need care for a family member?",
+      "body": "Tell us what you need and where, and we will contact you as soon as booking opens in your area."
+    }
+  },
+  "about": {
+    "metaTitle": "About us",
+    "metaDescription": "CareGiver trains, verifies and certifies caregivers in Bangladesh and connects them fairly with employers abroad and families at home.",
+    "eyebrow": "About CareGiver",
+    "title": "Care is skilled work. We train for it, and we prove it.",
+    "lead": "Millions of Bangladeshis work abroad, and the world needs more caregivers. We built CareGiver so that caregivers from Bangladesh are properly trained, fairly recruited and trusted by the people they care for.",
+    "mission": {
+      "title": "Our mission",
+      "body": "To give every caregiver in Bangladesh a clear, honest path to skilled work, and to give every employer and family confidence in the person who arrives."
+    },
+    "principles": {
+      "title": "What we stand for",
+      "items": [
+        {
+          "title": "Verified, not assumed",
+          "body": "Identity, training and documents are checked by people, and every check is recorded."
+        },
+        {
+          "title": "Fair recruitment",
+          "body": "No job-promise fees. Clear contracts in a language the caregiver understands. Fees tracked against government limits."
+        },
+        {
+          "title": "Training that is real",
+          "body": "Online theory plus an in-person practical exam. A certificate only when both are passed."
+        },
+        {
+          "title": "Privacy by default",
+          "body": "Sensitive documents are stored securely and shared only with the caregiver's consent."
+        },
+        {
+          "title": "Support after placement",
+          "body": "Our work does not end at the airport. We check in after arrival and act on concerns."
+        },
+        {
+          "title": "Bangla first",
+          "body": "Everything a caregiver needs is in Bangla, on a phone, even on a slow connection."
+        }
+      ]
+    },
+    "what": {
+      "title": "What we do",
+      "items": [
+        "Register and verify caregivers across Bangladesh",
+        "Train them online and in practical classes",
+        "Issue certificates that anyone can check online",
+        "Place them with overseas employers through licensed recruitment",
+        "Connect families in Bangladesh with verified home caregivers"
+      ]
+    },
+    "final": {
+      "title": "Work with us",
+      "body": "Whether you are a caregiver, an employer, a training centre or a partner agency, we would like to hear from you."
+    }
+  },
+  "contact": {
+    "metaTitle": "Contact us",
+    "metaDescription": "Contact the CareGiver team about registering as a caregiver, hiring caregivers from Bangladesh or booking home care.",
+    "eyebrow": "Contact",
+    "title": "Talk to our team",
+    "lead": "Tell us who you are and what you need. We reply in Bangla or English.",
+    "topics": [
+      {
+        "title": "Caregivers",
+        "body": "Questions about registering, verification, training or jobs.",
+        "subject": "Caregiver question"
+      },
+      {
+        "title": "Overseas employers",
+        "body": "Share your demand: country, role, number of caregivers and timeline.",
+        "subject": "Employer demand"
+      },
+      {
+        "title": "Families",
+        "body": "Ask about home care and be told when booking opens in your area.",
+        "subject": "Home care enquiry"
+      },
+      {
+        "title": "Partners",
+        "body": "Training centres, recruiting agencies and NGOs who want to work with us.",
+        "subject": "Partnership"
+      }
+    ],
+    "write": "Email us",
+    "details": "Contact details",
+    "email": "Email",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp",
+    "address": "Office",
+    "hours": "Office hours",
+    "pending": "Our contact details will be published here before launch."
   },
   "courses": {
-    "title": "Courses",
-    "lead": "Every course is taught in Bangla and English. Pass all lessons and tests to receive a certificate.",
+    "metaDescription": "Caregiver training courses in Bangla and English: Foundation, Specialised and Overseas ready, with quizzes, practical exams and verifiable certificates.",
+    "eyebrow": "Training",
+    "title": "Caregiver training",
+    "lead": "Every course is taught in Bangla and English. Pass all lessons and tests to receive a certificate that employers can check online.",
+    "levelsTitle": "Course levels",
+    "allCourses": "Open courses",
     "free": "Free",
     "hours": "{n} hours",
     "practical": "Includes a practical exam",
@@ -51,12 +694,20 @@
     "noBatches": "No practical classes are scheduled yet.",
     "enrollInApp": "Enrol in the CareGiver app.",
     "back": "All courses",
-    "lessonTypes": { "video": "Video", "pdf": "PDF", "text": "Reading" },
-    "minutes": "{n} min"
+    "lessonTypes": {
+      "video": "Video",
+      "pdf": "PDF",
+      "text": "Reading"
+    },
+    "minutes": "{n} min",
+    "lessons": "{n} lessons",
+    "view": "View course"
   },
   "verify": {
+    "metaDescription": "Check whether a CareGiver certificate is valid. Enter the code printed on the certificate or scan its QR code.",
+    "eyebrow": "Certificate check",
     "title": "Check a certificate",
-    "lead": "Enter the code printed on the certificate, for example CG-7KQ2-M8XP.",
+    "lead": "Enter the code printed on the certificate, for example CG-7KQ2-M8XP. You can also scan the QR code on the certificate with your phone camera.",
     "label": "Certificate code",
     "submit": "Check",
     "invalidFormat": "Codes look like CG-XXXX-XXXX.",
@@ -74,11 +725,35 @@
       "expired": "Expired",
       "revoked": "Revoked"
     },
-    "another": "Check another code"
+    "another": "Check another code",
+    "how": {
+      "title": "What the result means",
+      "items": [
+        {
+          "title": "Valid",
+          "body": "The certificate was issued by CareGiver and is current."
+        },
+        {
+          "title": "Expired",
+          "body": "It was real but has passed its end date. The holder needs a refresher course."
+        },
+        {
+          "title": "Revoked",
+          "body": "It was withdrawn and should not be relied on."
+        }
+      ]
+    },
+    "privacy": "We show only the holder's name, the course and the dates. No other personal details are shared."
   },
   "footer": {
-    "rights": "CareGiver",
-    "tagline": "Trained, verified caregivers from Bangladesh."
+    "tagline": "Training, verifying and connecting caregivers from Bangladesh with employers abroad and families at home.",
+    "forCaregivers": "Caregivers",
+    "forHiring": "Hiring",
+    "company": "Company",
+    "licence": "Overseas placements through BMET recruiting licence",
+    "licencePending": "Overseas placements are processed through a BMET-licensed recruiting agency. Licence details will be published before placements open.",
+    "rights": "All rights reserved.",
+    "year": "2026"
   },
   "notFound": {
     "title": "Page not found",

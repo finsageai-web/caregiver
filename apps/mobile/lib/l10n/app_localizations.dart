@@ -808,6 +808,120 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Medication support'**
   String get skillMedicationSupport;
+
+  /// No description provided for @welcomeTagline.
+  ///
+  /// In en, this message translates to:
+  /// **'Train in Bangla, get certified, and work in Bangladesh or abroad.'**
+  String get welcomeTagline;
+
+  /// No description provided for @signInBenefitFree.
+  ///
+  /// In en, this message translates to:
+  /// **'Free registration and Foundation course'**
+  String get signInBenefitFree;
+
+  /// No description provided for @signInBenefitCertificate.
+  ///
+  /// In en, this message translates to:
+  /// **'A certificate employers can check online'**
+  String get signInBenefitCertificate;
+
+  /// No description provided for @signInBenefitJobs.
+  ///
+  /// In en, this message translates to:
+  /// **'Home-care jobs in Bangladesh and placements overseas'**
+  String get signInBenefitJobs;
+
+  /// No description provided for @signInPrivacy.
+  ///
+  /// In en, this message translates to:
+  /// **'We use your number only to sign you in and to send you updates about your account.'**
+  String get signInPrivacy;
+
+  /// No description provided for @journeyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your path'**
+  String get journeyTitle;
+
+  /// No description provided for @journeyRegister.
+  ///
+  /// In en, this message translates to:
+  /// **'Register'**
+  String get journeyRegister;
+
+  /// No description provided for @journeyVerify.
+  ///
+  /// In en, this message translates to:
+  /// **'Get verified'**
+  String get journeyVerify;
+
+  /// No description provided for @journeyTrain.
+  ///
+  /// In en, this message translates to:
+  /// **'Train'**
+  String get journeyTrain;
+
+  /// No description provided for @journeyCertify.
+  ///
+  /// In en, this message translates to:
+  /// **'Get certified'**
+  String get journeyCertify;
+
+  /// No description provided for @journeyWork.
+  ///
+  /// In en, this message translates to:
+  /// **'Find work'**
+  String get journeyWork;
+
+  /// No description provided for @journeyNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Next step: {step}'**
+  String journeyNext(String step);
+
+  /// No description provided for @quickLinks.
+  ///
+  /// In en, this message translates to:
+  /// **'Quick links'**
+  String get quickLinks;
+
+  /// No description provided for @quickDocuments.
+  ///
+  /// In en, this message translates to:
+  /// **'Upload documents'**
+  String get quickDocuments;
+
+  /// No description provided for @quickCourses.
+  ///
+  /// In en, this message translates to:
+  /// **'Find a course'**
+  String get quickCourses;
+
+  /// No description provided for @quickCertificates.
+  ///
+  /// In en, this message translates to:
+  /// **'My certificates'**
+  String get quickCertificates;
+
+  /// No description provided for @safetyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Stay safe'**
+  String get safetyTitle;
+
+  /// No description provided for @safetyBody.
+  ///
+  /// In en, this message translates to:
+  /// **'CareGiver never asks for money for a job promise. Never pay anyone to get an overseas job, and never hand your passport to a stranger.'**
+  String get safetyBody;
+
+  /// No description provided for @dashboardLead.
+  ///
+  /// In en, this message translates to:
+  /// **'Here is where you are on your caregiving path.'**
+  String get dashboardLead;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

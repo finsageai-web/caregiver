@@ -24,7 +24,8 @@ function SwitchLink({ href, other, label }: { href: string; other: Locale; label
     <Link
       href={href}
       hrefLang={other}
-      className="rounded-full border border-stone-300 px-3 py-1 text-sm text-stone-700 hover:border-stone-500"
+      lang={other}
+      className="inline-flex min-h-10 items-center rounded-lg border border-stone-300 px-3 text-[15px] font-medium text-stone-800 hover:border-stone-500"
     >
       {label}
     </Link>

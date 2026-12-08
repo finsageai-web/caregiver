@@ -5,8 +5,24 @@ import 'package:material_ui/material_ui.dart';
 
 import 'fake_backend.dart';
 
+/// Lays the app out on a typical Android phone screen (360 x 780 logical pixels).
+void usePhoneScreen(WidgetTester tester) {
+  tester.view.physicalSize = const Size(1080, 2340);
+  tester.view.devicePixelRatio = 3;
+  addTearDown(tester.view.reset);
+}
+
+/// Scrolls [finder] into view, then taps it.
+Future<void> scrollAndTap(WidgetTester tester, Finder finder) async {
+  // Lists build lazily, so scroll the first list until the target has been built and shown.
+  await tester.scrollUntilVisible(finder, 200, scrollable: find.byType(Scrollable).first);
+  await tester.pumpAndSettle();
+  await tester.tap(finder);
+}
+
 void main() {
   testWidgets('signs in with phone and code', (tester) async {
+    usePhoneScreen(tester);
     final backend = FakeBackend();
     final session = backend.session();
     await session.restore();
@@ -14,12 +30,12 @@ void main() {
     await tester.pumpAndSettle();
 
     await tester.enterText(find.byKey(const Key('phone')), '123');
-    await tester.tap(find.byKey(const Key('send-code')));
+    await scrollAndTap(tester, find.byKey(const Key('send-code')));
     await tester.pump();
     expect(find.textContaining('valid Bangladeshi'), findsOneWidget);
 
     await tester.enterText(find.byKey(const Key('phone')), '01712345678');
-    await tester.tap(find.byKey(const Key('send-code')));
+    await scrollAndTap(tester, find.byKey(const Key('send-code')));
     await tester.pumpAndSettle();
     expect(find.textContaining('+8801712345678'), findsOneWidget);
 
@@ -34,6 +50,7 @@ void main() {
   });
 
   testWidgets('sends a complete profile for review', (tester) async {
+    usePhoneScreen(tester);
     final backend = FakeBackend();
     final session = backend.session(token: 'tok');
     await session.restore();
@@ -51,13 +68,14 @@ void main() {
   });
 
   testWidgets('passes a quiz and sees the certificate', (tester) async {
+    usePhoneScreen(tester);
     final backend = FakeBackend();
     final session = backend.session(token: 'tok');
     await session.restore();
     await tester.pumpWidget(CaregiverApp(session: session));
     await tester.pumpAndSettle();
 
-    await tester.tap(find.text('Foundation caregiving'));
+    await scrollAndTap(tester, find.text('Foundation caregiving'));
     await tester.pumpAndSettle();
     await tester.tap(find.text('Start test'));
     await tester.pumpAndSettle();
@@ -72,6 +90,7 @@ void main() {
   });
 
   testWidgets('switches the app to Bangla', (tester) async {
+    usePhoneScreen(tester);
     final backend = FakeBackend();
     final session = backend.session();
     await session.restore();

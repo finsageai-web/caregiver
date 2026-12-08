@@ -4,6 +4,7 @@ import 'l10n/app_localizations.dart';
 import 'screens/home_shell.dart';
 import 'screens/sign_in/phone_screen.dart';
 import 'state/session.dart';
+import 'theme.dart';
 import 'widgets/session_scope.dart';
 
 class CaregiverApp extends StatelessWidget {
@@ -24,11 +25,7 @@ class CaregiverApp extends StatelessWidget {
           supportedLocales: AppLocalizations.supportedLocales,
           // The plural form also brings the matching Cupertino and widgets delegates.
           localizationsDelegates: const [AppLocalizations.delegate, ...GlobalMaterialLocalizations.delegates],
-          theme: ThemeData(
-            colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF0F766E)),
-            useMaterial3: true,
-            inputDecorationTheme: const InputDecorationTheme(border: OutlineInputBorder()),
-          ),
+          theme: buildTheme(),
           home: switch (session.status) {
             SessionStatus.loading => const Scaffold(body: Center(child: CircularProgressIndicator())),
             SessionStatus.signedOut => const PhoneScreen(),

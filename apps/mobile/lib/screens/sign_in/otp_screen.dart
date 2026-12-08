@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/app_localizations.dart';
 import '../../widgets/async_view.dart';
+import '../../widgets/brand.dart';
 import '../../widgets/session_scope.dart';
 
 class OtpScreen extends StatefulWidget {
@@ -59,17 +60,22 @@ class _OtpScreenState extends State<OtpScreen> {
         child: ListView(
           padding: const EdgeInsets.all(24),
           children: [
+            const Align(alignment: Alignment.centerLeft, child: BrandMark(size: 48)),
+            const SizedBox(height: 20),
             Text(l.otpTitle, style: Theme.of(context).textTheme.headlineSmall),
             const SizedBox(height: 8),
-            Text(l.otpLead(widget.phone)),
+            Text(l.otpLead(widget.phone), style: Theme.of(context).textTheme.bodyLarge),
             const SizedBox(height: 24),
             TextField(
               key: const Key('otp'),
               controller: _controller,
               keyboardType: TextInputType.number,
+              autofocus: true,
               maxLength: 6,
               autofillHints: const [AutofillHints.oneTimeCode],
-              decoration: InputDecoration(labelText: l.otpLabel, errorText: _error, errorMaxLines: 3),
+              textAlign: TextAlign.center,
+              style: const TextStyle(fontSize: 28, fontWeight: FontWeight.w600, letterSpacing: 12),
+              decoration: InputDecoration(labelText: l.otpLabel, errorText: _error, errorMaxLines: 3, counterText: ''),
               onChanged: (v) {
                 if (v.length == 6) _verify();
               },
