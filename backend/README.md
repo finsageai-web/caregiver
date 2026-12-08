@@ -1,58 +1,74 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# CareGiver backend
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Laravel 13 API and Filament 5 admin panel on PostgreSQL.
 
-## About Laravel
+## Run locally
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
-
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
-
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
-
-## Learning Laravel
-
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
-
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
-
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
-
-## Agentic Development
-
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+Requirements: PHP 8.3+, Composer, PostgreSQL 16.
 
 ```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+cd backend
+composer install
+cp .env.example .env
+php artisan key:generate
+# create the database named in .env (default: caregiver / caregiver / secret)
+php artisan migrate --seed
+php artisan serve
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+- Admin panel: http://localhost:8000/admin, sign in as `admin@caregiver.test` / `password`
+  (created by the seeder in `local` only; change it immediately anywhere else).
+- API: http://localhost:8000/api/v1. Endpoint list in [../docs/api.md](../docs/api.md).
+- In development, SMS messages are written to `storage/logs/laravel.log` and the OTP is always
+  `OTP_TEST_CODE` (123456) unless `APP_ENV=production`.
 
-## Contributing
+## Tests
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+```bash
+php artisan test              # SQLite in memory, fast
+vendor/bin/pint --test        # code style
+```
 
-## Code of Conduct
+CI runs the same suite on PostgreSQL 16 for every pull request.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## How it is put together
 
-## Security Vulnerabilities
+| Area | Where |
+| --- | --- |
+| Roles and permissions | `app/Enums/Role.php`, `app/Enums/Permission.php`, `database/seeders/RolesAndPermissionsSeeder.php` |
+| Phone OTP sign-in | `app/Services/OtpService.php`, `app/Http/Controllers/Api/V1/AuthController.php` |
+| Caregiver verification | `app/Services/CaregiverVerificationService.php` (status history + audit log) |
+| Documents | `app/Services/DocumentService.php`, private `documents` disk, links expire after 5 minutes |
+| Training and certificates | `app/Services/TrainingService.php` |
+| Admin panel | `app/Filament/Resources/*` |
+| Bangla / English | `lang/bn`, `lang/en`; content columns are JSON `{"en": ..., "bn": ...}` |
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### Rules worth knowing
 
-## License
+- Caregivers sign in with phone + SMS code; staff with email + password. One API token per device.
+- A profile can be submitted only when the required fields and the documents marked
+  "required for verification" (NID front, NID back, selfie) are uploaded. It is locked while under review.
+- NID, passport and document numbers are encrypted at rest. Every time staff or the caregiver opens a
+  document, an `audit_logs` row is written first.
+- Money is stored as integers in the smallest unit (poisha) with a currency code.
+- A course is complete when every lesson is done and every assessment has a passing attempt. Courses
+  that require a practical exam wait for a trainer's grade. Completion issues a certificate with a
+  public code (`CG-XXXX-XXXX`) checked at `GET /api/v1/certificates/verify/{code}`.
+- Failed quizzes can be retaken after the course's wait period (14 days by default).
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### Staff roles
+
+| Role | Can |
+| --- | --- |
+| verification_officer | View caregivers, open documents, approve or reject documents and profiles |
+| recruiter | As above, plus suspend caregivers |
+| trainer | Courses, practical batches, attendance, grading, certificates |
+| finance | Mark paid enrollments |
+| super_admin | Everything, including staff accounts and the audit log |
+
+## Not built yet
+
+- Real SMS gateway driver (the `SmsSender` interface is ready; only the log driver exists).
+- Online payments (SSLCommerz / bKash). Paid enrollments wait for staff to mark them paid.
+- Push notifications (device tokens are already stored), document expiry reminders, virus scanning.
+- Direct-to-storage uploads with presigned URLs (uploads go through the API for now).

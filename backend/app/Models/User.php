@@ -26,6 +26,8 @@ class User extends Authenticatable implements FilamentUser
 
     protected $hidden = ['password', 'remember_token'];
 
+    protected $attributes = ['is_active' => true, 'locale' => 'bn'];
+
     protected function casts(): array
     {
         return [

@@ -5,6 +5,7 @@ namespace Tests\Feature;
 use App\Enums\CaregiverStatus;
 use App\Enums\Role;
 use App\Models\AuditLog;
+use App\Models\DocumentType;
 use App\Models\User;
 use App\Services\CaregiverVerificationService;
 use App\Services\DocumentService;
@@ -12,6 +13,7 @@ use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Validation\ValidationException;
+use Laravel\Sanctum\Sanctum;
 use Tests\TestCase;
 
 class CaregiverRegistrationTest extends TestCase
@@ -149,7 +151,7 @@ class CaregiverRegistrationTest extends TestCase
     public function test_caregiver_cannot_see_or_delete_another_caregivers_document(): void
     {
         $other = User::factory()->caregiver()->create();
-        $type = \App\Models\DocumentType::where('code', 'nid_front')->first();
+        $type = DocumentType::where('code', 'nid_front')->first();
         $doc = app(DocumentService::class)->upload($other->caregiverProfile, $type, UploadedFile::fake()->image('n.jpg'));
 
         $this->actingAsCaregiver();
@@ -170,7 +172,7 @@ class CaregiverRegistrationTest extends TestCase
 
     public function test_staff_cannot_use_caregiver_endpoints(): void
     {
-        \Laravel\Sanctum\Sanctum::actingAs(User::factory()->role(Role::Trainer)->create());
+        Sanctum::actingAs(User::factory()->role(Role::Trainer)->create());
         $this->getJson('/api/v1/caregiver/profile')->assertForbidden();
     }
 

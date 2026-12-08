@@ -14,8 +14,6 @@ class Assessment extends Model
 
     protected $fillable = ['course_id', 'title', 'type', 'pass_mark', 'questions', 'position'];
 
-    protected $hidden = ['questions'];
-
     protected function casts(): array
     {
         return ['title' => 'array', 'type' => AssessmentType::class, 'questions' => 'array'];

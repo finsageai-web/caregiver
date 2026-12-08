@@ -2,10 +2,11 @@
 
 namespace App\Http\Resources;
 
+use App\Models\CaregiverProfile;
 use Illuminate\Http\Request;
 use Illuminate\Http\Resources\Json\JsonResource;
 
-/** @mixin \App\Models\CaregiverProfile */
+/** @mixin CaregiverProfile */
 class CaregiverProfileResource extends JsonResource
 {
     /** Shown to the caregiver who owns the profile. */

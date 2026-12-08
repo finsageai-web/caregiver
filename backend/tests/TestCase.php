@@ -5,6 +5,7 @@ namespace Tests;
 use App\Models\User;
 use Database\Seeders\DocumentTypeSeeder;
 use Database\Seeders\RolesAndPermissionsSeeder;
+use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Foundation\Testing\TestCase as BaseTestCase;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\Storage;
@@ -16,7 +17,7 @@ abstract class TestCase extends BaseTestCase
     {
         parent::setUp();
 
-        if (in_array(\Illuminate\Foundation\Testing\RefreshDatabase::class, class_uses_recursive($this), true)) {
+        if (in_array(RefreshDatabase::class, class_uses_recursive($this), true)) {
             $this->seed([RolesAndPermissionsSeeder::class, DocumentTypeSeeder::class]);
         }
         Storage::fake('documents');

@@ -2,10 +2,11 @@
 
 namespace App\Http\Resources;
 
+use App\Models\DocumentType;
 use Illuminate\Http\Request;
 use Illuminate\Http\Resources\Json\JsonResource;
 
-/** @mixin \App\Models\DocumentType */
+/** @mixin DocumentType */
 class DocumentTypeResource extends JsonResource
 {
     public function toArray(Request $request): array

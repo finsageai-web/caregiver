@@ -25,8 +25,9 @@ class AppServiceProvider extends ServiceProvider
     {
         Model::preventSilentlyDiscardingAttributes(! $this->app->isProduction());
 
-        // Super admins pass every permission check.
-        Gate::before(fn ($user) => $user->hasRole(Role::SuperAdmin->value) ? true : null);
+        // Super admins hold every permission (abilities named like "courses.manage").
+        // Policy methods that are hard-coded to false (e.g. deleting audit logs) still apply to them.
+        Gate::before(fn ($user, string $ability) => str_contains($ability, '.') && $user->hasRole(Role::SuperAdmin->value) ? true : null);
 
         RateLimiter::for('otp', fn (Request $request) => [
             Limit::perHour(5)->by('otp:'.preg_replace('/\D/', '', (string) $request->input('phone'))),
